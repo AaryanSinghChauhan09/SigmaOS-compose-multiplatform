@@ -1,6 +1,6 @@
 ---
 name: sigmaos-compose-multiplatform-maintenance
-description: Maintain SigmaOS-compose-multiplatform (system): Compose Multiplatform declarative UI runtime for SigmaOS
+description: "Maintain SigmaOS-compose-multiplatform (system): Compose Multiplatform declarative UI runtime for SigmaOS"
 ---
 
 # SigmaOS-compose-multiplatform Maintenance & Parity Skill
