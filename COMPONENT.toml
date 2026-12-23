@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-compose-multiplatform"
 version = "0.1.0"
-category = "platform"
+category = "Platform"
 description = "Compose Multiplatform declarative UI runtime for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
