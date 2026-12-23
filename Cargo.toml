@@ -3,6 +3,7 @@ name = "sigmaos_compose_multiplatform"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-compose-multiplatform"
 description = "Compose Multiplatform declarative UI runtime for SigmaOS"
 
 [[bin]]
